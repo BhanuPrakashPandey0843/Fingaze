@@ -1,0 +1,218 @@
+Here's a professional and well-structured Product Requirements Document (PRD) for your Stock Market Dashboard Web Application project.
+
+
+---
+
+📄 Product Requirements Document (PRD)
+
+📌 Project Name:
+
+StockSight
+"A Smart Stock Market Dashboard with AI-Powered Predictions"
+
+
+---
+
+🧭 1. Overview
+
+StockSight is a web-based fintech dashboard that allows users to visualize historical stock market data, analyze trends, and use AI to predict the next day’s stock price. The app will provide an intuitive and responsive user interface with real-time or mock data, helping users make informed financial decisions.
+
+
+---
+
+🎯 2. Goals
+
+Provide a simple yet powerful dashboard for viewing stock price trends.
+
+Enable AI-driven predictions of next-day stock prices.
+
+Help assess user proficiency in full-stack development, data handling, and AI integration.
+
+
+
+---
+
+👤 3. Target Users
+
+Aspiring investors or finance enthusiasts
+
+Developers and data scientists
+
+Recruiters evaluating internship candidates
+
+General users interested in stock analytics
+
+
+
+---
+
+📚 4. Key Features
+
+✅ 4.1 Dashboard Page
+
+Left Panel:
+
+Scrollable list of 10+ company names (e.g., Reliance, TCS, Infosys)
+
+
+Main Panel:
+
+Line chart of historical stock prices
+
+Data shown for selected time range (1M, 3M, 1Y, etc.)
+
+
+52-week high/low, volume, average price displayed
+
+
+✅ 4.2 AI Prediction Page
+
+Form to select company and date range
+
+Returns predicted next-day closing price
+
+Prediction graph (Actual vs. Predicted)
+
+
+✅ 4.3 Landing Page
+
+Intro to the platform
+
+Features highlight
+
+“Get Started” button linking to Dashboard
+
+
+✅ 4.4 (Optional) About Page
+
+Overview of technology stack
+
+Purpose of the app
+
+Brief intro to the creator
+
+
+
+---
+
+🧱 5. Tech Stack
+
+Layer	Tech
+
+Frontend	React + Vite, Chart.js
+Backend API	Node.js + Express
+AI/ML	Python (Flask or FastAPI)
+Database	PostgreSQL
+Data Source	yfinance (or mock CSV)
+Deployment	Render / Vercel / Railway
+Optional	Docker for containerization
+
+
+
+---
+
+🔀 6. User Flow
+
+1. Landing Page → Click Get Started
+
+
+2. Redirect to Dashboard
+
+
+3. User selects a company → Chart + stats shown
+
+
+4. User goes to Prediction Page
+
+
+5. Enters company and date range → Sees prediction
+
+
+
+
+---
+
+🔐 7. Non-Functional Requirements
+
+Responsive on all screen sizes
+
+Fast loading with Vite
+
+API response time < 500ms (for local test data)
+
+Secure input handling and sanitization
+
+Easily deployable via Docker or Render
+
+
+
+---
+
+📈 8. AI/ML Requirements
+
+Use historical data to train a simple model (e.g., Linear Regression or LSTM)
+
+Return predicted closing price for the next day
+
+Show prediction confidence (optional)
+
+
+
+---
+
+📦 9. Deliverables
+
+GitHub repo with:
+
+Complete source code
+
+Sample data (if applicable)
+
+Screenshot or live deployment link
+
+README.md with:
+
+Development approach
+
+Technologies used
+
+Challenges faced
+
+
+
+
+
+---
+
+📅 10. Timeline (Suggested)
+
+Task	Time Estimate
+
+Setup frontend & backend	1–2 days
+Company list & API integration	2 days
+Chart display (Chart.js)	1 day
+AI model + prediction page	2–3 days
+Styling + responsive design	1 day
+Deployment + README	1–2 days
+
+
+
+---
+
+✅ 11. Evaluation Criteria
+
+Code quality & organization
+
+Working frontend/backend integration
+
+AI model implementation accuracy
+
+UI/UX design & responsiveness
+
+Documentation and deployment
+
+
+
+---
+
+Would you like me to also generate a clean README.md template for this project or a starter folder structure?
